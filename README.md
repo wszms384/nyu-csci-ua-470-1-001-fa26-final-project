@@ -100,9 +100,9 @@ For book already on loan, show an error. For invalid due date, show an error. |
 | Related use cases | Extends UC10: View Search Result. Includes UC12: Save Data. |
 | Actors            | User |
 
-**UC9: View Loan Records**
+**UC9: View Loan List**
 
-| UC Reference Name | UC9: View Loan Records |
+| UC Reference Name | UC9: View Loan List |
 |-------------------|------------------------|
 | Overview          | User views all loan records; for each outstanding loan the system determines whether it is overdue and highlights it. |
 | Related use cases | None |
@@ -134,6 +134,29 @@ For book already on loan, show an error. For invalid due date, show an error. |
 
 # 3. Sequence Diagrams
 
+There are five sequence diagrams: login sequence diagram, add book sequence diagram,
+view book list sequence diagram, search book sequence diagram and view loan list sequence diagram.
+The edit and remove book sequence diargrams are drawn with the view book list sequence diagram.
+The loan and return book sequence diagrams are draw with the search book sequence diagram.
+
+The sequence diagrams use alt to reflect the interaction logic of **View/Edit/Remove** and **Search/Loan/Return**.
+
 ## 3.1 Login Sequence Diagram
 
 ![](UML/login_sequence.png)
+
+## 3.2 Add Book Sequence Diagram
+
+![](UML/add_book_sequence.png)
+
+## 3.3 View Book List Sequence Diagram
+
+![](UML/view_book_list_sequence.png)
+
+## 3.4 Search Book Sequence Diagram
+
+![](UML/search_book_sequence.png)
+
+## 3.5 View Loan List Sequence Diagram
+
+![](UML/view_loan_list_sequence.png)
