@@ -25,3 +25,9 @@ GUI and will store data in local CSV files using Java file I/O.
 - GUI: Java Swing. 
 - Persistence: local CSV files via Java I/O. 
 - Version control: GitHub.
+
+# 2. Use Cases
+
+## 2.1 Use Case Diagram
+
+![](UML/use_cases.png)
