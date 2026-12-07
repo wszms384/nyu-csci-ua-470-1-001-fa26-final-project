@@ -18,7 +18,7 @@
         <mxCell id="GPsNm47970PtQwcuXx7E-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value=":SearchBookGUI" vertex="1">
           <mxGeometry height="1080" width="100" x="314" y="60" as="geometry" />
         </mxCell>
-        <mxCell id="w4jxPSytX_vDNwkGQG3J-2" edge="1" parent="GPsNm47970PtQwcuXx7E-4" style="html=1;align=left;spacingLeft=2;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w4jxPSytX_vDNwkGQG3J-1" value="check loaned">
+        <mxCell id="w4jxPSytX_vDNwkGQG3J-2" edge="1" parent="GPsNm47970PtQwcuXx7E-4" style="html=1;align=left;spacingLeft=2;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w4jxPSytX_vDNwkGQG3J-1" value="validate info">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="81" y="392" />
@@ -89,8 +89,8 @@
         <mxCell id="GPsNm47970PtQwcuXx7E-18" parent="GPsNm47970PtQwcuXx7E-16" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;" value="&lt;b&gt;[click return]&lt;/b&gt;" vertex="1">
           <mxGeometry height="10" width="765" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="GPsNm47970PtQwcuXx7E-19" edge="1" parent="GPsNm47970PtQwcuXx7E-16" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPsNm47970PtQwcuXx7E-4" value="select a book, enter member name, click loan()">
-          <mxGeometry relative="1" width="80" x="-0.1963" as="geometry">
+        <mxCell id="GPsNm47970PtQwcuXx7E-19" edge="1" parent="GPsNm47970PtQwcuXx7E-16" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPsNm47970PtQwcuXx7E-4" value="select a book, enter member name/due date, click loan()">
+          <mxGeometry relative="1" width="80" x="-0.1345" y="-2" as="geometry">
             <mxPoint as="offset" />
             <Array as="points" />
             <mxPoint x="25" y="78" as="sourcePoint" />
@@ -100,12 +100,12 @@
         <mxCell id="w4jxPSytX_vDNwkGQG3J-3" parent="GPsNm47970PtQwcuXx7E-16" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=170;" value="&lt;b&gt;alt&lt;/b&gt;" vertex="1">
           <mxGeometry height="240" width="731" x="9" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="w4jxPSytX_vDNwkGQG3J-4" parent="w4jxPSytX_vDNwkGQG3J-3" style="text;html=1;" value="&lt;b&gt;[book is not loaned]&lt;/b&gt;" vertex="1">
+        <mxCell id="w4jxPSytX_vDNwkGQG3J-4" parent="w4jxPSytX_vDNwkGQG3J-3" style="text;html=1;" value="&lt;b&gt;[book can be not loaned]&lt;/b&gt;" vertex="1">
           <mxGeometry height="20" relative="1" width="100" as="geometry">
             <mxPoint x="20" y="40" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w4jxPSytX_vDNwkGQG3J-5" parent="w4jxPSytX_vDNwkGQG3J-3" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;" value="&lt;b&gt;[book is loaned]&lt;/b&gt;" vertex="1">
+        <mxCell id="w4jxPSytX_vDNwkGQG3J-5" parent="w4jxPSytX_vDNwkGQG3J-3" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;" value="&lt;b&gt;[book cann&#39;t be loaned]&lt;/b&gt;" vertex="1">
           <mxGeometry height="10" width="731" y="160" as="geometry" />
         </mxCell>
         <mxCell id="w4jxPSytX_vDNwkGQG3J-6" parent="w4jxPSytX_vDNwkGQG3J-3" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
@@ -152,7 +152,7 @@
           <mxGeometry height="30" width="10" x="345" y="110" as="geometry" />
         </mxCell>
         <mxCell id="k7rkpWhOB7BLdDfao1rS-14" parent="GPsNm47970PtQwcuXx7E-16" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=170;" value="&lt;b&gt;alt&lt;/b&gt;" vertex="1">
-          <mxGeometry height="250" width="725" x="15" y="510" as="geometry" />
+          <mxGeometry height="270" width="725" x="15" y="490" as="geometry" />
         </mxCell>
         <mxCell id="k7rkpWhOB7BLdDfao1rS-15" parent="k7rkpWhOB7BLdDfao1rS-14" style="text;html=1;" value="&lt;b&gt;[book is loaned]&lt;/b&gt;" vertex="1">
           <mxGeometry height="20" relative="1" width="100" as="geometry">
@@ -160,7 +160,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="k7rkpWhOB7BLdDfao1rS-16" parent="k7rkpWhOB7BLdDfao1rS-14" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;labelPerimeter=1;" value="&lt;b&gt;[book is not loaned]&lt;/b&gt;" vertex="1">
-          <mxGeometry height="10" width="725" y="180" as="geometry" />
+          <mxGeometry height="10" width="725" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ocHq5hECbG9ja5R-5LYM-2" edge="1" parent="k7rkpWhOB7BLdDfao1rS-14" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="false">
+          <mxGeometry relative="1" x="0.6327" as="geometry">
+            <Array as="points">
+              <mxPoint x="431" y="220" />
+            </Array>
+            <mxPoint x="529" y="220" as="sourcePoint" />
+            <mxPoint x="333" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="k7rkpWhOB7BLdDfao1rS-11" parent="GPsNm47970PtQwcuXx7E-16" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="30" width="10" x="539" y="450" as="geometry" />
         </mxCell>
         <mxCell id="w4jxPSytX_vDNwkGQG3J-8" edge="1" parent="1" source="w4jxPSytX_vDNwkGQG3J-6" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPsNm47970PtQwcuXx7E-4" value="success">
           <mxGeometry relative="1" x="-0.0341" as="geometry">
@@ -176,13 +188,12 @@
             <mxPoint x="370" y="575" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="k7rkpWhOB7BLdDfao1rS-3" edge="1" parent="1" style="html=1;align=left;spacingLeft=2;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="k7rkpWhOB7BLdDfao1rS-11" value="check loaned">
+        <mxCell id="k7rkpWhOB7BLdDfao1rS-3" edge="1" parent="1" source="GPsNm47970PtQwcuXx7E-4" style="html=1;align=left;spacingLeft=2;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="k7rkpWhOB7BLdDfao1rS-11" value="isLoaned(isbn)">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="396" y="817" />
-              <mxPoint x="396" y="847" />
+              <mxPoint x="458.75" y="821" />
             </Array>
-            <mxPoint x="366" y="817" as="sourcePoint" />
+            <mxPoint x="366" y="798" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="k7rkpWhOB7BLdDfao1rS-5" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
@@ -225,9 +236,6 @@
             <mxPoint x="41" y="1105" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="k7rkpWhOB7BLdDfao1rS-11" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
-          <mxGeometry height="30" width="10" x="361" y="835" as="geometry" />
-        </mxCell>
         <mxCell id="k7rkpWhOB7BLdDfao1rS-12" edge="1" parent="1" source="k7rkpWhOB7BLdDfao1rS-5" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="success">
           <mxGeometry relative="1" x="-0.0341" as="geometry">
             <Array as="points">
@@ -240,6 +248,15 @@
           <mxGeometry relative="1" x="0.0341" as="geometry">
             <Array as="points" />
             <mxPoint x="365" y="940" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ocHq5hECbG9ja5R-5LYM-1" edge="1" parent="1" source="GPsNm47970PtQwcuXx7E-5" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="GPsNm47970PtQwcuXx7E-4" value="true">
+          <mxGeometry relative="1" x="0.6327" as="geometry">
+            <Array as="points">
+              <mxPoint x="459.75" y="890" />
+            </Array>
+            <mxPoint x="440" y="890" as="sourcePoint" />
+            <mxPoint x="360" y="890" as="targetPoint" />
           </mxGeometry>
         </mxCell>
       </root>

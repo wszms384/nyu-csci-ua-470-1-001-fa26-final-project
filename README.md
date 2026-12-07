@@ -160,3 +160,14 @@ The sequence diagrams use alt to reflect the interaction logic of **View/Edit/Re
 ## 3.5 View Loan List Sequence Diagram
 
 ![](UML/view_loan_list_sequence.png)
+
+## 4. Class Diagram
+
+**Core classes and responsibility division**
+
+- *Boundary*: gui package. Six GUI windows, include corresponding input fields, table and button event handling methods.
+- *Control*: controller package. `LibraryController`, which is responsible for coordinating interfaces and storage.
+- *Model*: model package. `Book` and `Loan` for book entity and loan record.
+- *Persistence*: storage package. `Storage` for persistence and `FileStorage` using CSV file as an implementation of `Storage`.
+
+![](UML/class.png)
