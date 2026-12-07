@@ -48,7 +48,7 @@ GUI and will store data in local CSV files using Java file I/O.
 | UC Reference Name | UC2: Add Book |
 |-------------------|---------------|
 | Overview          | User adds a new book record; the system validates and persists it to CSV. For duplicate ISBN or empty field, show an error, keep the input. |
-| Related use cases | None |
+| Related use cases | Includes UC12: Save Data. |
 | Actors            | User |
 
 **UC3: Edit Book**
@@ -129,7 +129,7 @@ For book already on loan, show an error. For invalid due date, show an error. |
 | UC Reference Name | UC12: Save Data |
 |-------------------|-----------------|
 | Overview          | Save books and loan records to CSV files. |
-| Related use cases | Included by UC3: Edit Book, UC4: Delete Book, UC7: Borrow Book and UC8: Return Book. |
+| Related use cases | Included by UC2: Add Book, UC3: Edit Book, UC4: Delete Book, UC7: Borrow Book and UC8: Return Book. |
 | Actors            | User |
 
 # 3. Sequence Diagrams
