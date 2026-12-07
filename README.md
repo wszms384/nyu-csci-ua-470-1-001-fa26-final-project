@@ -31,3 +31,102 @@ GUI and will store data in local CSV files using Java file I/O.
 ## 2.1 Use Case Diagram
 
 ![](UML/use_cases.png)
+
+## 2.2 Use Case Description
+
+**UC1: Login**
+
+| UC Reference Name | UC1: Login |
+|-------------------|------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+
+**UC2: Add Book**
+
+| UC Reference Name | UC2: Add Book |
+|-------------------|---------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC3: Edit Book**
+
+| UC Reference Name | UC3: Edit Book |
+|-------------------|----------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC4: Delete Book**
+
+| UC Reference Name | UC4: Delete Book |
+|-------------------|------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC5: View Book List**
+
+| UC Reference Name | UC5: View Book List |
+|-------------------|---------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC6: Search Book**
+
+| UC Reference Name | UC6: Search Book |
+|-------------------|------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC7: Borrow Book**
+
+| UC Reference Name | UC7: Borrow Book |
+|-------------------|------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC8: Return Book**
+
+| UC Reference Name | UC8: Return Book |
+|-------------------|------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC9: View Loan Records**
+
+| UC Reference Name | UC9: View Loan Records |
+|-------------------|------------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC10: View Search Result**
+
+| UC Reference Name | UC10: View Search Result |
+|-------------------|--------------------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC11: Load Data**
+
+| UC Reference Name | UC11: Load Data |
+|-------------------|-----------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
+
+**UC12: Save Data**
+
+| UC Reference Name | UC12: Save Data |
+|-------------------|-----------------|
+| Overview          | |
+| Related use cases | |
+| Actors            | User |
