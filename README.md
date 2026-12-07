@@ -38,8 +38,8 @@ GUI and will store data in local CSV files using Java file I/O.
 
 | UC Reference Name | UC1: Login |
 |-------------------|------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User logs in with a username and password; on success the system loads local CSV data and opens the main window. For invalid credentials, show an error, stay on the login window. |
+| Related use cases | Includes UC01: Load Data |
 | Actors            | User |
 
 
@@ -47,86 +47,87 @@ GUI and will store data in local CSV files using Java file I/O.
 
 | UC Reference Name | UC2: Add Book |
 |-------------------|---------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User adds a new book record; the system validates and persists it to CSV. For duplicate ISBN or empty field, show an error, keep the input. |
+| Related use cases | None |
 | Actors            | User |
 
 **UC3: Edit Book**
 
 | UC Reference Name | UC3: Edit Book |
 |-------------------|----------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User modifies the title and/or author of an existing book. For empty or invalid field, show an error. |
+| Related use cases | Extends UC5: View Book List. Includes UC12: Save Data. |
 | Actors            | User |
 
 **UC4: Delete Book**
 
 | UC Reference Name | UC4: Delete Book |
 |-------------------|------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User deletes a selected book. For loaned book, show an error. |
+| Related use cases | Extends UC5: View Book List. Includes UC12: Save Data. |
 | Actors            | User |
 
 **UC5: View Book List**
 
 | UC Reference Name | UC5: View Book List |
 |-------------------|---------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User views all books and their availability status. |
+| Related use cases | Extended by UC3: Edit Book and UC4: Delete Book |
 | Actors            | User |
 
 **UC6: Search Book**
 
 | UC Reference Name | UC6: Search Book |
 |-------------------|------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User searches for books by title, author, or ISBN. |
+| Related use cases | Includes UC10: View Search Result |
 | Actors            | User |
 
 **UC7: Borrow Book**
 
 | UC Reference Name | UC7: Borrow Book |
 |-------------------|------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User issues a loan for a member, creates a loan record, and updates the book status. 
+For book already on loan, show an error. For invalid due date, show an error. |
+| Related use cases | Extends UC10: View Search Result. Includes UC12: Save Data. |
 | Actors            | User |
 
 **UC8: Return Book**
 
 | UC Reference Name | UC8: Return Book |
 |-------------------|------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User returns a book, records the return date, and restores the book's availability. |
+| Related use cases | Extends UC10: View Search Result. Includes UC12: Save Data. |
 | Actors            | User |
 
 **UC9: View Loan Records**
 
 | UC Reference Name | UC9: View Loan Records |
 |-------------------|------------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User views all loan records; for each outstanding loan the system determines whether it is overdue and highlights it. |
+| Related use cases | None |
 | Actors            | User |
 
 **UC10: View Search Result**
 
 | UC Reference Name | UC10: View Search Result |
 |-------------------|--------------------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | User views the search result; borrow/return the searched books. |
+| Related use cases | Extended by UC7: Borrow Book and UC8: Return Book |
 | Actors            | User |
 
 **UC11: Load Data**
 
 | UC Reference Name | UC11: Load Data |
 |-------------------|-----------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | Load books and loan records from CSV files. |
+| Related use cases | Included by UC1: Login |
 | Actors            | User |
 
 **UC12: Save Data**
 
 | UC Reference Name | UC12: Save Data |
 |-------------------|-----------------|
-| Overview          | |
-| Related use cases | |
+| Overview          | Save books and loan records to CSV files. |
+| Related use cases | Included by UC3: Edit Book, UC4: Delete Book, UC7: Borrow Book and UC8: Return Book |
 | Actors            | User |
