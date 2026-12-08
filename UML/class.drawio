@@ -11,7 +11,7 @@
           <mxGeometry height="420" width="680" x="-340" y="920" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-61" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fillColor=none;" value="controller" vertex="1">
-          <mxGeometry height="430" width="435" x="430" y="870" as="geometry" />
+          <mxGeometry height="430" width="480" x="430" y="870" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-62" parent="1" style="shape=folder;fontStyle=1;spacingTop=10;tabWidth=40;tabHeight=14;tabPosition=left;html=1;whiteSpace=wrap;fillColor=none;align=left;verticalAlign=top;" value="storage" vertex="1">
           <mxGeometry height="250" width="580" x="210" y="1360" as="geometry" />
@@ -194,49 +194,49 @@
           <mxGeometry height="8" width="160" y="52" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-10" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="LibraryController" vertex="1">
-          <mxGeometry height="372" width="360" x="475" y="910" as="geometry" />
+          <mxGeometry height="372" width="395" x="475" y="910" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-11" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- storage: Storage" vertex="1">
-          <mxGeometry height="26" width="360" y="26" as="geometry" />
+          <mxGeometry height="26" width="395" y="26" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-14" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- bookMap: HashMap" vertex="1">
-          <mxGeometry height="26" width="360" y="52" as="geometry" />
+          <mxGeometry height="26" width="395" y="52" as="geometry" />
         </mxCell>
         <mxCell id="XrWh6OldtN4AITOGp3Tr-1" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loanHistory: List" vertex="1">
-          <mxGeometry height="26" width="360" y="78" as="geometry" />
+          <mxGeometry height="26" width="395" y="78" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-15" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loanList: List" vertex="1">
-          <mxGeometry height="26" width="360" y="104" as="geometry" />
+          <mxGeometry height="26" width="395" y="104" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-12" parent="YKcoMO3IHto0ylx92KX5-10" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="8" width="360" y="130" as="geometry" />
+          <mxGeometry height="8" width="395" y="130" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-79" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ isLoaned(isbn: String): boolean" vertex="1">
-          <mxGeometry height="26" width="360" y="138" as="geometry" />
+          <mxGeometry height="26" width="395" y="138" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-13" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addBook(book: Book): void" vertex="1">
-          <mxGeometry height="26" width="360" y="164" as="geometry" />
+          <mxGeometry height="26" width="395" y="164" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-34" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ updateBook(Book book): void" vertex="1">
-          <mxGeometry height="26" width="360" y="190" as="geometry" />
+        <mxCell id="YKcoMO3IHto0ylx92KX5-34" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ updateBook(isbn: String, title: String, author: String, amount: int): void" vertex="1">
+          <mxGeometry height="26" width="395" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-33" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ deleteBook(isbn: String): void" vertex="1">
-          <mxGeometry height="26" width="360" y="216" as="geometry" />
+        <mxCell id="YKcoMO3IHto0ylx92KX5-33" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ removeBook(isbn: String): void" vertex="1">
+          <mxGeometry height="26" width="395" y="216" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-36" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getBookList(): List" vertex="1">
-          <mxGeometry height="26" width="360" y="242" as="geometry" />
+          <mxGeometry height="26" width="395" y="242" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-35" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ searchBook(isbn, name, author): List" vertex="1">
-          <mxGeometry height="26" width="360" y="268" as="geometry" />
+        <mxCell id="YKcoMO3IHto0ylx92KX5-35" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ searchBook(isbn: String, name: String, author: String): List" vertex="1">
+          <mxGeometry height="26" width="395" y="268" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-43" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ returnBook(book: Book): void" vertex="1">
-          <mxGeometry height="26" width="360" y="294" as="geometry" />
+        <mxCell id="YKcoMO3IHto0ylx92KX5-43" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ returnBook(isbn: String, returnDate: Date): void" vertex="1">
+          <mxGeometry height="26" width="395" y="294" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-37" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ loanBook(book: Book, member: String, dueDate: Date): void" vertex="1">
-          <mxGeometry height="26" width="360" y="320" as="geometry" />
+        <mxCell id="YKcoMO3IHto0ylx92KX5-37" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ loanBook(isbn: String, member: String, dueDate: Date): void" vertex="1">
+          <mxGeometry height="26" width="395" y="320" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-44" parent="YKcoMO3IHto0ylx92KX5-10" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ getLoanList(): List" vertex="1">
-          <mxGeometry height="26" width="360" y="346" as="geometry" />
+          <mxGeometry height="26" width="395" y="346" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-16" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Book" vertex="1">
           <mxGeometry height="372" width="270" x="50" y="946" as="geometry" />

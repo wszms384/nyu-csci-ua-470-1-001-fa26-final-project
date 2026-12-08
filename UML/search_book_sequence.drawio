@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="第 1 页" id="DZZjzSPGRwDtCaBErWtJ">
-    <mxGraphModel dx="1414" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1704" dy="1013" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -182,7 +182,7 @@
             <mxPoint x="370" y="645" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w4jxPSytX_vDNwkGQG3J-7" edge="1" parent="1" source="GPsNm47970PtQwcuXx7E-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w4jxPSytX_vDNwkGQG3J-6" value="loanBook(Book)">
+        <mxCell id="w4jxPSytX_vDNwkGQG3J-7" edge="1" parent="1" source="GPsNm47970PtQwcuXx7E-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="w4jxPSytX_vDNwkGQG3J-6" value="loanBook(isbn, member, dueDate)">
           <mxGeometry relative="1" x="0.0341" as="geometry">
             <Array as="points" />
             <mxPoint x="370" y="575" as="sourcePoint" />
@@ -244,7 +244,7 @@
             <mxPoint x="365" y="1010" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="k7rkpWhOB7BLdDfao1rS-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="k7rkpWhOB7BLdDfao1rS-5" value="returnBook(Book)">
+        <mxCell id="k7rkpWhOB7BLdDfao1rS-13" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="k7rkpWhOB7BLdDfao1rS-5" value="returnBook(isbn, returnDate)">
           <mxGeometry relative="1" x="0.0341" as="geometry">
             <Array as="points" />
             <mxPoint x="365" y="940" as="sourcePoint" />

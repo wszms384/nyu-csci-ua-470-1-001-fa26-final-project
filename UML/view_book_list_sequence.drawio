@@ -222,7 +222,7 @@
             <mxPoint x="474.5" y="545" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t0XV6UMx34Psr-yOI_sL-6" edge="1" parent="1" source="Olzii4SppNFARLPl7_A8-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t0XV6UMx34Psr-yOI_sL-5" value="updateBook(book)">
+        <mxCell id="t0XV6UMx34Psr-yOI_sL-6" edge="1" parent="1" source="Olzii4SppNFARLPl7_A8-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t0XV6UMx34Psr-yOI_sL-5" value="updateBook(book info)">
           <mxGeometry relative="1" x="0.2598" as="geometry">
             <Array as="points">
               <mxPoint x="498.25" y="470" />
@@ -239,7 +239,7 @@
             <mxPoint x="474" y="987" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="t0XV6UMx34Psr-yOI_sL-26" edge="1" parent="1" source="Olzii4SppNFARLPl7_A8-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t0XV6UMx34Psr-yOI_sL-22" value="removeBook(book)">
+        <mxCell id="t0XV6UMx34Psr-yOI_sL-26" edge="1" parent="1" source="Olzii4SppNFARLPl7_A8-4" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="t0XV6UMx34Psr-yOI_sL-22" value="removeBook(isbn)">
           <mxGeometry relative="1" x="0.2185" as="geometry">
             <mxPoint x="1" as="offset" />
             <Array as="points">
