@@ -48,6 +48,10 @@ public class Book {
         this.author = author;
     }
 
+    public int getAmount() {
+        return amount;
+    }
+
     /**
      * Check the book is available or not
      *
