@@ -187,7 +187,7 @@
         <mxCell id="YKcoMO3IHto0ylx92KX5-5" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ViewLoansGUI" vertex="1">
           <mxGeometry height="60" width="160" x="680" y="395" as="geometry" />
         </mxCell>
-        <mxCell id="YKcoMO3IHto0ylx92KX5-6" parent="YKcoMO3IHto0ylx92KX5-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ loanTable: Table" vertex="1">
+        <mxCell id="YKcoMO3IHto0ylx92KX5-6" parent="YKcoMO3IHto0ylx92KX5-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- loanTable: Table" vertex="1">
           <mxGeometry height="26" width="160" y="26" as="geometry" />
         </mxCell>
         <mxCell id="YKcoMO3IHto0ylx92KX5-7" parent="YKcoMO3IHto0ylx92KX5-5" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" value="" vertex="1">
