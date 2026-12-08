@@ -4,10 +4,7 @@ import model.Book;
 import model.Loan;
 import storage.Storage;
 
-import java.util.ArrayList;
-import java.util.Date;
-import java.util.HashMap;
-import java.util.List;
+import java.util.*;
 
 /**
  * Library Controller
@@ -16,7 +13,7 @@ public class LibraryController {
     // Storage instance
     private final Storage storage;
     // Book map
-    private final HashMap<String, Book> bookMap = new HashMap<>();
+    private final Map<String, Book> bookMap = new HashMap<>();
     // Loan records
     private final List<Loan> loanList = new ArrayList<>();
     // Loan history
