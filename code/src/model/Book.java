@@ -22,7 +22,7 @@ public class Book {
      * @param amount the available amount
      */
     public Book(String isbn, String title, String author, int amount) {
-        this.isbn = isbn;
+        this.isbn = isbn.toUpperCase();
         this.title = title;
         this.author = author;
         this.amount = amount;
@@ -50,6 +50,10 @@ public class Book {
 
     public int getAmount() {
         return amount;
+    }
+
+    public void setAmount(int amount) {
+        this.amount = amount;
     }
 
     /**

@@ -1,6 +1,7 @@
 package model;
 
 import java.util.Date;
+import java.util.Locale;
 
 /**
  * Book Loan Record
@@ -39,7 +40,7 @@ public class Loan {
      * @param returnDate the return date
      */
     public Loan(String isbn, String member, Date borrowDate, Date dueDate, Date returnDate) {
-        this.isbn = isbn;
+        this.isbn = isbn.toUpperCase();
         this.member = member;
         this.borrowDate = borrowDate;
         this.dueDate = dueDate;

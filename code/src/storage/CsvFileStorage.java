@@ -10,6 +10,7 @@ import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
+import java.util.Locale;
 
 /**
  * The CSV file Storage
@@ -110,7 +111,7 @@ public class CsvFileStorage implements Storage {
             return null;
         }
 
-        String isbn = parts[0].strip();
+        String isbn = parts[0].strip().toUpperCase();
         String title = parts[1].strip();
         String author = parts[2].strip();
         int amount = Integer.parseInt(parts[3].strip());
