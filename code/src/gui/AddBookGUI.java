@@ -11,15 +11,15 @@ import java.awt.event.ActionEvent;
 public class AddBookGUI extends JDialog {
     private final LibraryController libraryController;
 
-    private final JTextField bookISBNField = new JTextField(16);
-    private final JTextField bookTitleField = new JTextField(16);
-    private final JTextField bookAuthorField = new JTextField(16);
-    private final JTextField copyAmountField = new JTextField(16);
+    private final JTextField bookISBNField = new JTextField();
+    private final JTextField bookTitleField = new JTextField();
+    private final JTextField bookAuthorField = new JTextField();
+    private final JTextField copyAmountField = new JTextField();
     private final JButton addButton = new JButton("Add Book");
     private final JButton cancelButton = new JButton("Cancel");
 
     public AddBookGUI(JFrame parent, LibraryController libraryController) {
-        super(parent, "Add Book To Library");
+        super(parent, "Add Book To Library", true);
         this.libraryController = libraryController;
         initUI();
         bindEvents();

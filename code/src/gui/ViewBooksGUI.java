@@ -29,7 +29,7 @@ public class ViewBooksGUI extends JDialog {
 
 
     public ViewBooksGUI(JFrame parent, LibraryController libraryController) {
-        super(parent, "Book Management");
+        super(parent, "Book Management", true);
         this.parent = parent;
         this.libraryController = libraryController;
 

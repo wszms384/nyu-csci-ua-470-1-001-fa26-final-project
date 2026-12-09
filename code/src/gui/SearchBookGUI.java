@@ -35,7 +35,7 @@ public class SearchBookGUI extends JDialog {
     private final JFrame parent;
 
     public SearchBookGUI(JFrame parent, LibraryController libraryController) {
-        super(parent, "Book Search And Loan");
+        super(parent, "Book Search And Loan", true);
         this.parent = parent;
         this.libraryController = libraryController;
 
