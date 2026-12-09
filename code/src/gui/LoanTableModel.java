@@ -6,10 +6,8 @@ import javax.swing.table.AbstractTableModel;
 import java.time.format.DateTimeFormatter;
 import java.util.List;
 
-/**
- * Table model for Loan table
- */
 public class LoanTableModel extends AbstractTableModel {
+
     private static final DateTimeFormatter FMT = DateTimeFormatter.ofPattern("uuuu-MM-dd");
     private static final String[] COLUMNS = {"ISBN", "Borrower", "Borrow Date", "Due Date", "Return Date"};
 
