@@ -7,6 +7,8 @@ import java.io.*;
 import java.text.DateFormat;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
+import java.time.DateTimeException;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -15,10 +17,9 @@ import java.util.List;
  * The CSV file Storage
  */
 public class CsvFileStorage implements Storage {
-    // Date format
-    private static final String DATE_FORMAT = "dd/MM/yyyy";
     // Loan field number
-    private static final int LOAN_FIELD_NUMBER = 5;
+    private static final int LOAN_FIELD_NUMBER_PARTIAL = 4;
+    private static final int LOAN_FIELD_NUMBER_FULL = 5;
     // Book field member
     private static final int BOOK_FIELD_NUMBER = 4;
 
@@ -119,19 +120,17 @@ public class CsvFileStorage implements Storage {
 
     // Convert loan record to CSV string
     private static String loanToString(Loan loan) {
-        DateFormat df = new SimpleDateFormat(DATE_FORMAT);
-
         StringBuilder sb = new StringBuilder();
         sb.append(loan.getISBN());
         sb.append(",");
         sb.append(loan.getMember());
         sb.append(",");
-        sb.append(df.format(loan.getBorrowDate()));
+        sb.append(loan.getBorrowDate());
         sb.append(",");
-        sb.append(df.format(loan.getDueDate()));
-        sb.append(",");
+        sb.append(loan.getDueDate());
         if (loan.isReturned()) {
-            sb.append(df.format(loan.getReturnDate()));
+            sb.append(",");
+            sb.append(loan.getReturnDate());
         }
 
         return sb.toString();
@@ -139,25 +138,24 @@ public class CsvFileStorage implements Storage {
 
     // Parse loan from CSV string
     private static Loan parseLoan(String loanString) {
-        DateFormat df = new SimpleDateFormat(DATE_FORMAT);
         String[] parts = loanString.strip().split(",");
-        if (parts.length != LOAN_FIELD_NUMBER) {
+        if (parts.length != LOAN_FIELD_NUMBER_PARTIAL && parts.length != LOAN_FIELD_NUMBER_FULL) {
             return null;
         }
 
         String isbn = parts[0].strip();
         String member = parts[1].strip();
         try {
-            Date borrowDate = df.parse(parts[2].strip());
-            Date dueDate = df.parse(parts[3].strip());
-            String returnDateString = parts[4].strip();
+            LocalDate borrowDate = LocalDate.parse(parts[2].strip());
+            LocalDate dueDate = LocalDate.parse(parts[3].strip());
 
-            if (returnDateString.isEmpty()) {
-                return new Loan(isbn, member, borrowDate, dueDate);
+            if (parts.length == LOAN_FIELD_NUMBER_FULL) {
+                String returnDateString = parts[4].strip();
+                return new Loan(isbn, member, borrowDate, dueDate, LocalDate.parse(returnDateString));
             } else {
-                return new Loan(isbn, member, borrowDate, dueDate, df.parse(returnDateString));
+                return new Loan(isbn, member, borrowDate, dueDate);
             }
-        } catch (ParseException e) {
+        } catch (DateTimeException e) {
             return null;
         }
     }

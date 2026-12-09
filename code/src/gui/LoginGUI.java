@@ -35,7 +35,7 @@ public class LoginGUI extends JFrame {
         try (BufferedReader br = new BufferedReader(new FileReader(PASSWORDS_FILE))) {
             String line;
             while ((line = br.readLine()) != null) {
-                String[] parts = line.strip().split(",");
+                String[] parts = line.strip().split("\t");
                 if (parts.length != 2) {
                     continue;
                 }

@@ -4,6 +4,7 @@ import model.Book;
 import model.Loan;
 import storage.Storage;
 
+import java.time.LocalDate;
 import java.util.*;
 
 /**
@@ -149,23 +150,15 @@ public class LibraryController {
     public List<Book> searchBook(String isbn, String title, String author) {
         List<Book> bookList = new ArrayList<>();
 
-        if (isbn != null) {
-            isbn = isbn.toUpperCase();
-        }
-
-        if (title != null) {
-            title = title.toUpperCase();
-        }
-
-        if (author != null) {
-            author = author.toUpperCase();
-        }
+        isbn = isbn.toUpperCase();
+        title = title.toUpperCase();
+        author = author.toUpperCase();
 
         for (Book book : bookMap.values()) {
             // Find a book match condition
-            if ((isbn != null && book.getISBN().contains(isbn)) ||
-                    (title != null && book.getTitle().toUpperCase().contains(title)) ||
-                    (author != null && book.getAuthor().toUpperCase().contains(author))) {
+            if ((!isbn.isEmpty() && book.getISBN().contains(isbn)) ||
+                    (!title.isEmpty() && book.getTitle().toUpperCase().contains(title)) ||
+                    (!author.isEmpty() && book.getAuthor().toUpperCase().contains(author))) {
                 bookList.add(book);
             }
         }
@@ -180,7 +173,7 @@ public class LibraryController {
      * @param returnDate return date
      * @throws LibraryException error happens
      */
-    public void returnBook(String isbn, Date returnDate) throws LibraryException {
+    public void returnBook(String isbn, LocalDate returnDate) throws LibraryException {
         isbn = isbn.toUpperCase();
         // no such book
         if (!bookMap.containsKey(isbn)) {
@@ -189,7 +182,7 @@ public class LibraryController {
 
         int index = -1;
         for (int i = 0; i < loanList.size(); i++) {
-            // find lona record
+            // find loan record
             if (loanList.get(i).getISBN().equals(isbn)) {
                 index = i;
                 break;
@@ -227,7 +220,7 @@ public class LibraryController {
      * @param dueDate    due date
      * @throws LibraryException error happens
      */
-    public void loanBook(String isbn, String member, Date borrowDate, Date dueDate) throws LibraryException {
+    public void loanBook(String isbn, String member, LocalDate borrowDate, LocalDate dueDate) throws LibraryException {
         isbn = isbn.toUpperCase();
         // no such book
         if (!bookMap.containsKey(isbn)) {
@@ -239,6 +232,11 @@ public class LibraryController {
         // book is not available
         if (!book.isAvailable()) {
             throw new LibraryException("Book with ISBN " + isbn + " is not available");
+        }
+
+        // invalid due date
+        if (dueDate.isBefore(borrowDate)) {
+            throw new LibraryException("Invalid due date");
         }
 
         // borrow book

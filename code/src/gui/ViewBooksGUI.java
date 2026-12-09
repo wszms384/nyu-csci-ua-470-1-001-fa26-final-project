@@ -14,14 +14,14 @@ import java.util.List;
 public class ViewBooksGUI extends JDialog {
     private final LibraryController libraryController;
 
-    private JTextField newBookTitle = new JTextField();
-    private JTextField newBookAuthor = new JTextField();
-    private JTextField newCopyAmount = new JTextField();
+    private final JTextField newBookTitle = new JTextField();
+    private final JTextField newBookAuthor = new JTextField();
+    private final JTextField newCopyAmount = new JTextField();
 
-    private JButton modifyBookButton = new JButton("Modify Book");
-    private JButton deleteBookButton = new JButton("Delete Book");
-    private JButton resetButton = new JButton("Reset");
-    private JButton cancelButton = new JButton("Cancel");
+    private final JButton modifyBookButton = new JButton("Modify Book");
+    private final JButton deleteBookButton = new JButton("Delete Book");
+    private final JButton resetButton = new JButton("Reset");
+    private final JButton cancelButton = new JButton("Cancel");
 
     private JTable bookTable;
     private DefaultTableModel bookTableModel;
@@ -62,7 +62,7 @@ public class ViewBooksGUI extends JDialog {
 
     private JPanel createLeftPanel() {
         JPanel panel = new JPanel(new GridBagLayout());
-        panel.setBorder(BorderFactory.createTitledBorder("Book Information"));
+        panel.setBorder(BorderFactory.createTitledBorder("Book Information (click table row to autofill)"));
 
         addLabeledRow(panel, 0, "New Book Title:", newBookTitle);
         addLabeledRow(panel, 1, "New Book Author:", newBookAuthor);

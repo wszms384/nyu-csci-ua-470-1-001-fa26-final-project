@@ -1,7 +1,7 @@
 package model;
 
-import java.util.Date;
-import java.util.Locale;
+
+import java.time.LocalDate;
 
 /**
  * Book Loan Record
@@ -12,11 +12,11 @@ public class Loan {
     // borrow member
     private final String member;
     // borrow date
-    private final Date borrowDate;
+    private final LocalDate borrowDate;
     // due date
-    private final Date dueDate;
+    private final LocalDate dueDate;
     // return date
-    private Date returnDate;
+    private LocalDate returnDate;
 
     /**
      * Construct a loan record
@@ -26,7 +26,7 @@ public class Loan {
      * @param borrowDate the borrow date
      * @param dueDate    the due date
      */
-    public Loan(String isbn, String member, Date borrowDate, Date dueDate) {
+    public Loan(String isbn, String member, LocalDate borrowDate, LocalDate dueDate) {
         this(isbn, member, borrowDate, dueDate, null);
     }
 
@@ -39,7 +39,7 @@ public class Loan {
      * @param dueDate    the due date
      * @param returnDate the return date
      */
-    public Loan(String isbn, String member, Date borrowDate, Date dueDate, Date returnDate) {
+    public Loan(String isbn, String member, LocalDate borrowDate, LocalDate dueDate, LocalDate returnDate) {
         this.isbn = isbn.toUpperCase();
         this.member = member;
         this.borrowDate = borrowDate;
@@ -55,15 +55,15 @@ public class Loan {
         return member;
     }
 
-    public Date getBorrowDate() {
+    public LocalDate getBorrowDate() {
         return borrowDate;
     }
 
-    public Date getDueDate() {
+    public LocalDate getDueDate() {
         return dueDate;
     }
 
-    public Date getReturnDate() {
+    public LocalDate getReturnDate() {
         return returnDate;
     }
 
@@ -77,7 +77,7 @@ public class Loan {
      * @return true/false
      */
     public boolean isOverdue() {
-        return returnDate.getTime() > dueDate.getTime();
+        return returnDate.isAfter(dueDate);
     }
 
     /**
@@ -85,7 +85,7 @@ public class Loan {
      *
      * @param returnDate the return date
      */
-    public void markReturned(Date returnDate) {
+    public void markReturned(LocalDate returnDate) {
         this.returnDate = returnDate;
     }
 }
