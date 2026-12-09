@@ -11,6 +11,7 @@ import java.time.LocalDate;
 
 public class ViewLoansGUI extends JDialog {
     private static final Color COLOR_RETURNED = new Color(220, 245, 220);
+    private static final Color COLOR_OVERDUE_RETURNED = new Color(255, 250, 205);
     private static final Color COLOR_OVERDUE = new Color(255, 220, 220);
     private static final Color COLOR_NORMAL = Color.WHITE;
 
@@ -53,6 +54,7 @@ public class ViewLoansGUI extends JDialog {
 
         JPanel legend = new JPanel(new FlowLayout(FlowLayout.LEFT, 14, 6));
         legend.add(createLegendItem(COLOR_RETURNED, "Returned"));
+        legend.add(createLegendItem(COLOR_OVERDUE_RETURNED, "Overdue Returned"));
         legend.add(createLegendItem(COLOR_OVERDUE, "Overdue"));
         legend.add(createLegendItem(COLOR_NORMAL, "Normal"));
 
@@ -78,17 +80,25 @@ public class ViewLoansGUI extends JDialog {
         return table;
     }
 
-
+    // Get row background color
     private static Color getRowColor(Loan r) {
+        // returned
         if (r.isReturned()) {
+            // overdue returned
+            if (r.getReturnDate().isAfter(r.getDueDate())) {
+                return COLOR_OVERDUE_RETURNED;
+            }
+
             return COLOR_RETURNED;
         }
 
+        // overdue
         LocalDate today = LocalDate.now();
         if (today.isAfter(r.getDueDate())) {
             return COLOR_OVERDUE;
         }
 
+        // normal
         return COLOR_NORMAL;
     }
 
