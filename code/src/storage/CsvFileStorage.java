@@ -10,7 +10,6 @@ import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
-import java.util.Locale;
 
 /**
  * The CSV file Storage
@@ -56,7 +55,7 @@ public class CsvFileStorage implements Storage {
     public List<Book> loadBooks() {
         List<Book> books = new ArrayList<>();
 
-        try (BufferedReader br = new BufferedReader(new FileReader(loanFilePath))) {
+        try (BufferedReader br = new BufferedReader(new FileReader(bookFilePath))) {
             String line;
             while ((line = br.readLine()) != null) {
                 Book book = parseBook(line);
@@ -75,7 +74,7 @@ public class CsvFileStorage implements Storage {
     public void saveLoans(List<Loan> loans) {
         try (BufferedWriter bw = new BufferedWriter(new FileWriter(loanFilePath))) {
             for (Loan loan : loans) {
-                bw.write(loan.toString());
+                bw.write(loanToString(loan));
                 bw.newLine();
             }
         } catch (IOException ignore) {
@@ -86,7 +85,7 @@ public class CsvFileStorage implements Storage {
     public void saveBooks(List<Book> books) {
         try (BufferedWriter bw = new BufferedWriter(new FileWriter(bookFilePath))) {
             for (Book book : books) {
-                bw.write(book.toString());
+                bw.write(bookToString(book));
                 bw.newLine();
             }
         } catch (IOException ignore) {
@@ -96,17 +95,17 @@ public class CsvFileStorage implements Storage {
     // Convert book to CSV string
     private static String bookToString(Book book) {
         return book.getISBN() +
-                "," +
+                "\t" +
                 book.getTitle() +
-                "," +
+                "\t" +
                 book.getAuthor() +
-                "," +
+                "\t" +
                 book.getAmount();
     }
 
     // Parse book from CSV String
     private static Book parseBook(String bookString) {
-        String[] parts = bookString.strip().split(",");
+        String[] parts = bookString.strip().split("\t");
         if (parts.length != BOOK_FIELD_NUMBER) {
             return null;
         }

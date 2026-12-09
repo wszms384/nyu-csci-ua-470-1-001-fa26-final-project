@@ -130,7 +130,7 @@ public class LoginGUI extends JFrame {
         // check password
         boolean ok = passwords.containsKey(username) && passwords.get(username).equals(password);
         if (ok) {
-            JOptionPane.showMessageDialog(this, "Login Success.\nWelcome " + username + "!",
+            JOptionPane.showMessageDialog(this, "Login success.\nWelcome " + username + "!",
                     "Success", JOptionPane.INFORMATION_MESSAGE);
             dispose();
             // open main GUI

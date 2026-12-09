@@ -83,7 +83,7 @@ public class LibraryController {
      * @param amount the available amount
      * @throws LibraryException error happens
      */
-    public void updateBook(String isbn, String title, String author, Integer amount) throws LibraryException {
+    public void updateBook(String isbn, String title, String author, int amount) throws LibraryException {
         isbn = isbn.toUpperCase();
         // no such book
         if (!bookMap.containsKey(isbn)) {
@@ -92,17 +92,17 @@ public class LibraryController {
 
         Book book = bookMap.get(isbn);
         // update title
-        if (title != null) {
+        if (title != null && !title.isEmpty()) {
             book.setTitle(title);
         }
 
         // update author
-        if (author != null) {
+        if (author != null && !author.isEmpty()) {
             book.setAuthor(author);
         }
 
         // update amount
-        if (amount != null) {
+        if (amount > 0) {
             book.setAmount(amount);
         }
 
